@@ -1,0 +1,27 @@
+### Listar estudiantes
+GET https://6a2c6fbf3e2b60ab038fbf7e.mockapi.io/api/v1/students
+
+### Crear un estudiante
+POST https://6a2c6fbf3e2b60ab038fbf7e.mockapi.io/api/v1/students
+Content-Type: application/json
+
+{
+    "name": "Guillermo",
+    "city": "Trujillo"
+}
+
+### Obtener a un estudiante
+GET https://6a2c6fbf3e2b60ab038fbf7e.mockapi.io/api/v1/students/1
+
+### Actualizar los datos de un estudiante con su id
+PUT https://6a2c6fbf3e2b60ab038fbf7e.mockapi.io/api/v1/students/1
+Content-Type: application/json
+
+{
+    "name": "Victor Modificado",
+    "city": "Chiclayo Modificado"
+}
+
+### Eliminar un estudiante con su id
+DELETE https://6a2c6fbf3e2b60ab038fbf7e.mockapi.io/api/v1/students/1
+

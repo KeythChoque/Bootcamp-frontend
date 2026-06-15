@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teoria CSS</title>
+    <style>
+        /*Pseudo Clases*/
+
+        button{
+            background-color: red;
+        }
+        button:hover{
+            background-color: yellow;
+        }
+        /*Pseudo elementos
+        Permite crear partes virtuales de un elemento*/
+        p{
+            color: blue;
+        }
+        p:before{
+            content: '🧠 X';
+            color: green;
+        }
+        p:after{
+            content: '🎅';
+        }
+        /*Selectores combinados
+        Selectores descendientes*/
+        article{
+            background-color: aquamarine;
+        }
+        article h2{
+            color: orange;
+        }
+        article strong{
+            color: peru;
+        }
+        /*selectores de multiples*/
+        h1, h3, em{
+            border: 5px solid salmon;
+        }
+        /*Herencia*/
+        body{
+            color: yellow;
+        }
+        button{
+            color:inherit;
+        }
+        a{
+            color:inherit;
+        }
+        /*Cascada*/
+        /*La casacada decide que estilo gana cuando hay conflictos.
+          Depende del orden, especificidad y herencia*/
+          header{
+            color: green;
+          }
+          .texto{
+            color: red;
+          }
+          #cabecera{
+            color:violet;
+          }
+          /*Unidades de medida*/
+          /*Absolutas: px, cm, in*/
+          /*Relativas: em, rem, %, vm, vh (modernas y flexibles)*/
+
+          /*Colores*/
+          h2{
+            color:fuchsia;
+            color: #9b6f17;/*0 - F  (red,green,blue)*/
+            color:hsl(99, 92%, 37%)/*hsl(hue, saturation, lightness)*/
+            color: hsla(99, 92%, 37%, 0.5)/*hsla(hue, saturation, lightness, alpha)*/
+            color:rgb(0 0 255)
+            color:rgba(0, 0, 255, 0)/*con transparencia*/
+          }
+    </style>
+</head>
+<body>
+    <button>Click aqui</button>
+    <p>Texto especial</p>
+    <article>
+        <h2>Bienvenido</h2>
+        <strong>Hola a todos</strong>
+    </article>
+    <section>
+        <h1>Titulo</h1>
+        <h2>Subtitulo</h2>
+        <strong>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Excepturi placeat dicta quo cumque magni expedita inventore vel facilis fugit quos aliquid modi officiis, eligendi earum ipsam amet maxime! Ut, vel.</strong>
+        <em>texto con enfasis</em>
+        <a href="">Soy un link</a>
+    </section>
+    <header id="cabecera" class="texto">
+        De que color Soy
+    </header>
+</body>
+</html>

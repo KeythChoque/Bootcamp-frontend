@@ -1,0 +1,29 @@
+body{
+    background-color: hsl(212, 45%, 89%);
+    font-family: "Outfit", sans-serif;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin:0;
+}
+main{
+    /*border:3px solid red;*/
+    width: 250px;
+    padding: 15px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 15px;
+    text-align: center;
+}
+
+img {
+    border-radius: 15px;
+}
+h1{
+    font-size: 20px;
+    color:hsl(218, 44%, 22%);
+}
+p{
+    color:hsl(216, 15%, 48%);
+}
